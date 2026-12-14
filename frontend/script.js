@@ -1,6 +1,4 @@
-
-const API_URL = "http://127.0.0.1:8000";
-
+const API_URL = "https://customer-segmentation-wt48.onrender.com";
 // Predict customer
 async function predictCustomer() {
 
